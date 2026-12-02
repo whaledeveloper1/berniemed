@@ -1,0 +1,15 @@
+{
+  "name": "berniemed",
+  "version": "1.0.0",
+  "description": "BERNIEMED Global Healthcare & Automated Hospital Management System",
+  "main": "server/index.js",
+  "scripts": {
+    "build": "npm --prefix client run build",
+    "start": "node server/index.js",
+    "test": "node --test server/test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}
